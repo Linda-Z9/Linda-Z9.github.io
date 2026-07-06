@@ -1,25 +1,362 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Yuezhu Zhao</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Linda Zhao | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f6f8fb;
+    color:#333;
+    line-height:1.6;
+
+}
+
+.container{
+
+    width:1000px;
+    max-width:90%;
+    margin:auto;
+}
+
+header{
+
+    background:#0B4F6C;
+    color:white;
+    padding:40px 0;
+    text-align:center;
+
+}
+
+header h1{
+
+    font-size:48px;
+
+}
+
+header p{
+
+    margin-top:10px;
+    font-size:20px;
+
+}
+
+.contact{
+
+    margin-top:20px;
+
+}
+
+.contact a{
+
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+
+}
+
+section{
+
+    background:white;
+    margin:30px 0;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.08);
+
+}
+
+h2{
+
+    color:#0B4F6C;
+    margin-bottom:20px;
+
+}
+
+.job{
+
+    margin-bottom:35px;
+
+}
+
+.job h3{
+
+    font-size:24px;
+
+}
+
+.company{
+
+    color:#666;
+    font-style:italic;
+    margin-bottom:10px;
+
+}
+
+.date{
+
+    float:right;
+    color:#777;
+    font-size:15px;
+
+}
+
+ul{
+
+    margin-left:25px;
+    margin-top:10px;
+
+}
+
+.skills{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+
+}
+
+footer{
+
+    text-align:center;
+    padding:40px;
+
+}
+
+.button{
+
+    display:inline-block;
+    background:#0B4F6C;
+    color:white;
+    padding:12px 24px;
+    border-radius:8px;
+    text-decoration:none;
+
+}
+
+</style>
+
 </head>
+
 <body>
-  <h1>Yuezhu Zhao</h1>
-  <p>MS Financial Engineering, NYU | Data Science | Machine Learning | Quantitative Modeling</p>
 
-  <h2>Experience</h2>
-  <h3>Backend Developer Intern — Hermes Capital Advisors</h3>
-  <p>Built LLM-based summarization and Q&A tools, data ingestion pipelines, and email automation systems.</p>
+<header>
 
-  <h3>Research Assistant — Boston University BIT Lab</h3>
-  <p>Worked on multi-agent LLM systems, machine learning pipelines, and data processing workflows.</p>
+<h1>Linda Zhao</h1>
 
-  <h2>Projects</h2>
-  <h3>Pairs Trading Strategy</h3>
-  <p>Developed a clustering-enhanced cointegration strategy with Python, pandas, scikit-learn, and statsmodels.</p>
+<p>Quantitative Research • Data Science • Machine Learning</p>
 
-  <h2>Contact</h2>
-  <p>Email: your-email@example.com</p>
-  <p>GitHub: github.com/your-username</p>
+<div class="contact">
+
+📧 linda.zhao@nyu.edu
+
+|
+
+📱 +1 (551) 414-8618
+
+|
+
+<a href="https://github.com/Linda-Z9">GitHub</a>
+
+|
+
+<a href="#">LinkedIn</a>
+
+</div>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2>About Me</h2>
+
+<p>
+
+I recently graduated from New York University with an M.S. in Financial Engineering after earning a B.S. in Mathematics with a minor in Computer Science. My interests include quantitative research, statistical modeling, machine learning, and backend engineering. I enjoy building end-to-end data science systems—from data collection and modeling to production deployment.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Education</h2>
+
+<h3>New York University</h3>
+
+<p><strong>M.S. Financial Engineering</strong> (2024–2026)</p>
+
+<br>
+
+<h3>New York University</h3>
+
+<p><strong>B.S. Mathematics</strong> | Minor in Computer Science (2020–2024)</p>
+
+</section>
+
+<section>
+
+<h2>Professional Experience</h2>
+
+<div class="job">
+
+<h3>Quantitative Research Intern
+<span class="date">Jun 2025 – Aug 2025</span>
+</h3>
+
+<div class="company">
+
+Hermes Capital Advisors
+
+</div>
+
+<ul>
+
+<li>Developed a statistical arbitrage research framework using Engle-Granger cointegration analysis.</li>
+
+<li>Estimated spread half-life and mean-reversion speed for candidate selection.</li>
+
+<li>Improved pair stability by introducing K-Means and hierarchical clustering before statistical testing.</li>
+
+<li>Built rolling-window backtesting with transaction costs, position sizing, and risk controls.</li>
+
+<li>Integrated research into a live trading pipeline capable of generating systematic signals.</li>
+
+</ul>
+
+</div>
+
+<div class="job">
+
+<h3>Quantitative Risk Modeling Intern
+<span class="date">Jul 2024 – Aug 2024</span>
+</h3>
+
+<div class="company">
+
+China Merchants Bank
+
+</div>
+
+<ul>
+
+<li>Built multi-factor equity risk models.</li>
+
+<li>Performed cross-sectional regressions for hundreds of securities.</li>
+
+<li>Constructed factor covariance matrices and VaR models.</li>
+
+</ul>
+
+</div>
+
+<div class="job">
+
+<h3>AI Research Intern
+<span class="date">Sep 2023 – Nov 2023</span>
+</h3>
+
+<div class="company">
+
+Global AI
+
+</div>
+
+<ul>
+
+<li>Built multi-agent LLM workflows using LangChain and CrewAI.</li>
+
+<li>Developed machine learning pipelines for financial prediction.</li>
+
+<li>Integrated Google Search and arXiv APIs.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div>
+
+<strong>Programming</strong>
+
+<p>Python, C++, SQL, R</p>
+
+</div>
+
+<div>
+
+<strong>Machine Learning</strong>
+
+<p>scikit-learn, XGBoost, pandas, NumPy</p>
+
+</div>
+
+<div>
+
+<strong>Backend</strong>
+
+<p>FastAPI, Docker, PostgreSQL, Redis</p>
+
+</div>
+
+<div>
+
+<strong>Finance</strong>
+
+<p>Statistical Arbitrage, Risk Modeling, Derivatives</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Resume</h2>
+
+<p>
+
+Download my latest resume below.
+
+</p>
+
+<br>
+
+<a class="button" href="resume.pdf">
+
+Download Resume
+
+</a>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Linda Zhao
+
+</footer>
+
 </body>
 </html>
